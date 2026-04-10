@@ -1,0 +1,121 @@
+.login-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 24px;
+  background:
+    linear-gradient(135deg, rgba(225, 48, 108, 0.08), rgba(253, 89, 73, 0.06)),
+    #fafafa;
+  color: #262626;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.login-window {
+  width: min(100%, 380px);
+  padding: 32px 28px 26px;
+  border: 1px solid #dbdbdb;
+  border-radius: 16px;
+  background: #ffffff;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.06);
+}
+
+.login-window h2 {
+  margin: 0 0 22px;
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+  color: #262626;
+}
+
+.login-window form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #737373;
+}
+
+.form-group input {
+  width: 100%;
+  min-height: 42px;
+  padding: 0 12px;
+  border: 1px solid #dbdbdb;
+  border-radius: 8px;
+  background: #fafafa;
+  color: #262626;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.form-group input::placeholder {
+  color: #8e8e8e;
+}
+
+.form-group input:focus {
+  outline: none;
+  border-color: #c7c7c7;
+  background: #ffffff;
+}
+
+.error {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: rgba(237, 73, 86, 0.1);
+  color: #ed4956;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.login-btn {
+  min-height: 42px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #e1306c 0%, #fd5949 100%);
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.login-btn:hover {
+  opacity: 0.94;
+}
+
+.toggle-mode {
+  margin: 18px 0 0;
+  text-align: center;
+  color: #737373;
+  line-height: 1.5;
+}
+
+.toggle-btn {
+  color: #e1306c;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.toggle-btn:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+  .login-container {
+    padding: 16px;
+  }
+
+  .login-window {
+    padding: 26px 20px 22px;
+  }
+}
